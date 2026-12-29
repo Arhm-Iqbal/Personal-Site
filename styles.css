@@ -124,6 +124,10 @@ main { max-width: 1120px; padding: 0 var(--gutter) 88px; margin: 0 auto; }
   box-shadow: 0 0 0 1px rgb(255 255 255 / .06), 0 12px 28px -14px rgb(0 0 0 / .9);
   color: var(--ink-dim); font-size: .75rem; font-weight: 600; letter-spacing: .08em;
 }
+.shelf .titled {
+  place-items: end start; padding: 14px; background: linear-gradient(200deg, hsl(var(--tone) 38% 27%), hsl(var(--tone) 32% 9%) 78%);
+  color: var(--ink); font-size: 1.0625rem; line-height: 1.2; letter-spacing: -.02em; overflow-wrap: anywhere;
+}
 .shelf h4 { margin-top: 14px; font-size: .875rem; font-weight: 600; line-height: 1.4; letter-spacing: -.015em; text-wrap: balance; }
 .shelf p { margin-top: 4px; color: var(--ink-dim); font-size: .75rem; line-height: 1.45; }
 .reach a { display: inline-flex; align-items: center; gap: .4em; }
